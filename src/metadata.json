@@ -1,0 +1,9 @@
+{
+    "OpenRGBPluginAPIVersion": 5,
+    "Id": "org.openrgb.plugins.hi75c-pro-dongle",
+    "Name": "LEOBOG Hi75C Pro (2.4 GHz)",
+    "Description": "Per-key RGB for the LEOBOG Hi75C Pro through its 2.4 GHz dongle (3554:FA09).",
+    "VersionStr": "1.0.0",
+    "Commit": "",
+    "Url": ""
+}

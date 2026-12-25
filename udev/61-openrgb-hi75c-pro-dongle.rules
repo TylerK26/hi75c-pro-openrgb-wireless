@@ -1,0 +1,8 @@
+# LEOBOG Hi75C Pro 2.4 GHz dongle: let the logged-in user control its lighting.
+# Only interface 1 (vendor channel) is opened up. Interface 0 carries keystrokes and stays root-only.
+# The file name must sort before 73-seat-late.rules for uaccess to work.
+ACTION=="remove", GOTO="hi75c_end"
+KERNEL!="hidraw*", GOTO="hi75c_end"
+ATTRS{idVendor}=="3554", ATTRS{idProduct}=="fa09", ENV{HI75C_DONGLE}="1"
+ENV{HI75C_DONGLE}=="1", ATTRS{bInterfaceNumber}=="01", TAG+="uaccess"
+LABEL="hi75c_end"
